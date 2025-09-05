@@ -1,0 +1,185 @@
+/* === Estilos generales === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f8f8;
+  color: #333;
+  line-height: 1.6;
+  padding: 0 10px;
+}
+
+/* === Encabezado === */
+.header {
+  background-color: #cce7f3; /* azul suave */
+  text-align: center;
+  padding: 15px;
+  border-bottom: 2px solid #999;
+}
+
+.header h1 {
+  font-family: "Georgia", serif;
+  font-size: 2rem;
+  color: #000;
+}
+
+/* === Contenedor principal === */
+.menu {
+  max-width: 900px;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 20px;
+}
+
+/* === Cada plato === */
+.plato {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 15px;
+  position: relative;
+  transition: transform 0.2s ease;
+}
+
+.plato:hover {
+  transform: translateY(-5px);
+}
+
+/* Título del plato */
+.nombre-plato {
+  font-family: "Brush Script MT", cursive;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  text-align: center;
+  color: #222;
+}
+
+/* Botón de favorito */
+.favorito {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: #333;
+}
+
+.favorito:hover {
+  color: #d11a2a;
+}
+
+/* Imagen del plato */
+.imagen-plato {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* Ingredientes */
+.ingredientes h3 {
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+  color: #c00;
+}
+
+.ingredientes ul {
+  list-style: none;
+  padding-left: 10px;
+}
+
+.ingredientes li {
+  font-size: 0.95rem;
+  color: #444;
+  margin-bottom: 3px;
+}
+
+/* Precios */
+.precio {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 10px 0;
+}
+
+.precio-anterior {
+  text-decoration: line-through;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.precio-actual {
+  font-weight: bold;
+  color: #111;
+  font-size: 1.2rem;
+}
+
+/* Acciones (cantidad y pedir) */
+.acciones {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.acciones button,
+.acciones input {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+.acciones input {
+  width: 50px;
+  text-align: center;
+}
+
+/* Botones cantidad */
+.menos, .mas {
+  background: #eee;
+  cursor: pointer;
+}
+
+.menos:hover, .mas:hover {
+  background: #ddd;
+}
+
+/* Botón pedir */
+.pedir {
+  background: #d11a2a;
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.pedir:hover {
+  background: #a90d1c;
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .menu {
+    grid-template-columns: 1fr;
+  }
+
+  .nombre-plato {
+    font-size: 1.5rem;
+  }
+
+  .acciones {
+    flex-wrap: wrap;
+  }
+}
